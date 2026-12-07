@@ -25,11 +25,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 677e5a22dab92be7ff021c8410525b9091975aef
 workflow-type: tm+mt
-source-wordcount: 2004
+source-wordcount: '2004'
 ht-degree: 0%
-
 ---
-
 # Erstellen von Journey-Segmenten für Kunden - Teil 2
 
 In Teil 2 erfahren Sie, wie Sie Zielgruppensegmente für Kauf und Kundenbindung erstellen, um das Kaufen von Journey und die Personalisierung von Inhalten durch Kunden zu verstehen. Mithilfe von Signalen wie „Jetzt buchen“-Klicks oder Logins identifizieren wir die Kauf- und Aufbewahrungsabsicht für eine effektive Analyse und zielgerichtetes Marketing.
@@ -116,7 +114,7 @@ Im Kreuzfahrtgeschäft kommen viele Gäste auf unsere Website, um eine Buchung z
 
 Einzelhandelskunden können möglicherweise Rücksendungen vornehmen oder ihr Treueprogramm verwalten. Abonnentinnen und Abonnenten von Medien oder Technologie verwenden das Produkt möglicherweise. Wenn sich Ihr Gast auf Ihrer Website befindet, um seine Beziehung zu Ihnen zu verwalten, ist dies ein Kundenbesuch, und wir sollten uns diese Signale ansehen. Und wenn Sie ein Online-Produkt bereitstellen, wie etwa Media, Tech, Online Banking oder andere, gibt es wahrscheinlich viele andere Arten von Besuchsabsichtssegmenten, die wir in dieser Serie nicht besprechen werden.
 
-Wie beim Segment „Kaufabsicht“ suchen wir nach sehr expliziten Anzeichen für eine Absicht. Für mich gibt es einen ganzen Bereich der Website, der sich mit der Verwaltung einer Kreuzfahrt beschäftigt, damit diese Seiten leicht zu erkennen sind. Dies könnte für andere Unternehmen komplexer sein. Achten Sie auf Signale wie Anmeldungen, Kontoverwaltung, Besuche auf Support-Seiten und Ähnliches.
+Wie beim Segment „Kaufabsicht“ suchen wir nach sehr expliziten Anzeichen für eine Absicht. Für mich haben wir einen ganzen Bereich der Website, der sich mit der Verwaltung einer Kreuzfahrt beschäftigt, damit es einfach ist, diese Seiten zu erkennen. Dies könnte für andere Unternehmen komplexer sein. Achten Sie auf Signale wie Anmeldungen, Kontoverwaltung, Besuche auf Support-Seiten und Ähnliches.
 
 Ich sollte beachten, dass „Bindung“ ein etwas seltsamer Name für diesen Besuchswunsch ist, da der Besucher nicht auf unserer Website ist, „sodass ich als Kunde beibehalten werden kann“. Die Bindung ist unsere Absicht für diesen Besuch. Denken Sie nur daran, gegenüber unseren Kunden empathisch zu sein und einen Customer-First-Fokus zu bewahren!
 

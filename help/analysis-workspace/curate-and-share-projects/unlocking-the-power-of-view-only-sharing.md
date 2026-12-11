@@ -1,6 +1,6 @@
 ---
 title: Erschließen der Möglichkeiten des Freigebens schreibgeschützter Projekte in Analysis Workspace
-description: Erfahren Sie, wie durch das Freigeben von Analysis Workspace-Projekten für Führungskräfte gebrauchsfertige Dashboards mit einer ordentlichen Benutzeroberfläche und vordefinierten Filteroptionen erstellt werden können und wie die „mobile Scorecard“ die Freigabe von KPIs für digitale Erlebnisse für Führungskräfte auch unterwegs vereinfachen kann.
+description: Erfahren Sie, wie durch das Freigeben von Analysis Workspace-Projekten für Führungskräfte gebrauchsfertige Dashboards mit einer ordentlichen Benutzeroberfläche und vordefinierten Filteroptionen erstellt werden können und wie die „mobile Scorecard“ das Freigeben von KPIs für digitale Erlebnisse für Führungskräfte auch unterwegs vereinfachen kann.
 feature: Curate and Share
 role: User
 level: Experienced
